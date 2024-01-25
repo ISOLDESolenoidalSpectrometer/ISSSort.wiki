@@ -1,0 +1,3 @@
+ISSSort is used by everybody analysing data taken from the ISOLDE Solenoidal Spectrometer. As of January 2024 that is 12 experiments, involving spokespersons from 11 different institutions. The data is mostly under analysis by PhD students and post-docs, who are also making developments to the code as they progress.
+
+If you would like to contribute, make a feature request or report a bug, please create an issue on the GitHub page. Alternatively, if you have fixed a bug or made an improvement to the code, please feel free to raise a pull request to the main repository, which will be reviewed and merged if it is appropriate to do so.
