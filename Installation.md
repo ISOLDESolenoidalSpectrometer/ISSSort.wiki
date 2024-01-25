@@ -1,6 +1,4 @@
-## Installation
-
-### Pre-requisites
+## Pre-requisites
 
 ISSSort is designed to run on UNIX operating systems and has been tested on many flavours of Linux (Ubuntu, CentOS, AlmaLinux, RHEL, Debian) and a wide variety of macOS versions (from 10.14 up to 14.3).
 Windows is not currently supported.
@@ -15,13 +13,13 @@ If it isn't, you will need to install the GSL libraries and reconfigure/rebuild 
 If you identify any issues with the compatibility to different ROOT versions or operating systems, please raise an issue on the GitHub page.
 
 
-### Download
+## Download
 
 ```bash
 git clone https://github.com/ISOLDESolenoidalSpectrometer/ISSSort
 ```
 
-### Compile
+## Compile
 
 ```bash
 cd ISSSort
@@ -30,7 +28,7 @@ make
 ```
 
 
-### Execute
+## Execute
 
 ```
 iss_sort
