@@ -1,4 +1,4 @@
-![ISSSort logo](https://github.com/ISOLDESolenoidalSpectrometer/ISSSort/blob/master/.isssort_logo.png)
+![ISSSort logo](https://github.com/ISOLDESolenoidalSpectrometer/ISSSort/blob/main/.isssort_logo.png)
 
 # Welcome to the ISSSort wiki!
 
