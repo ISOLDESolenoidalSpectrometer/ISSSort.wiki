@@ -59,7 +59,7 @@ new TBrowser
 
 
 
-## Running a full analysis
+# Running a full analysis
 
 1.
 
